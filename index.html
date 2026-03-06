@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Johnlord Vegafria | Virtual Assistant Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body, html { height: 100%; overflow-x: hidden; }
+    canvas#bgCanvas { position: fixed; top: 0; left: 0; z-index: -1; }
+
+    body { color: #fff; line-height: 1.6; background: #000; }
+    header { padding: 60px 20px; text-align: center; z-index: 1; position: relative; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+
+    nav { display: flex; justify-content: center; gap: 30px; background: rgba(0,0,0,0.5); padding: 15px 0; backdrop-filter: blur(5px); position: relative; z-index: 1;}
+    nav a { color: #00ff99; text-decoration: none; font-weight: 500; }
+    nav a:hover { color: #ffd700; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; background: rgba(0,0,0,0.5); border-radius: 15px; margin-bottom: 40px; position: relative; z-index: 1; }
+    h2 { font-size: 2rem; margin-bottom: 20px; color: #00ff99; }
+
+    .skills ul { list-style: none; display: flex; flex-wrap: wrap; gap: 15px; }
+    .skills li { background: rgba(0, 255, 153, 0.2); color: #00ff99; padding: 10px 15px; border-radius: 5px; }
+
+    .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .portfolio-item { background: rgba(0, 255, 153, 0.1); padding: 10px; border-radius: 10px; text-align: center; }
+    .portfolio-item img { width: 100%; border-radius: 10px; }
+    .portfolio-item p { margin-top: 10px; font-weight: 500; }
+
+    .contact form { display: flex; flex-direction: column; gap: 15px; }
+    .contact input, .contact textarea { padding: 10px; border-radius: 5px; border: none; background: rgba(0,0,0,0.3); color: #fff; }
+    .contact input::placeholder, .contact textarea::placeholder { color: #ccc; }
+    .contact button { background: #00ff99; color: #000; padding: 12px; border: none; border-radius: 5px; cursor: pointer; font-weight: 600; }
+    .contact button:hover { background: #00cc77; }
+
+    footer { text-align: center; padding: 20px; background: rgba(0,0,0,0.5); position: relative; z-index: 1;}
+    .social-links ul { list-style: none; padding: 0; display: flex; gap: 15px; justify-content: center; }
+    .social-links a { color: #00ff99; text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <canvas id="bgCanvas"></canvas>
+
+  <header>
+    <h1>Johnlord Vegafria</h1>
+    <p>Virtual Assistant | Data Entry | Email Management | Transcription | Calendar Management</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Johnlord Vegafria, an experienced Virtual Assistant specializing in data entry, email management, transcription, and calendar management. I have a proven track record of helping businesses streamline their operations and maintain organized digital workflows.</p>
+    <p>With a keen eye for detail and a commitment to delivering quality work on time, I aim to contribute my skills to your team and make a tangible impact on your business operations.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Data Entry & Management</li>
+      <li>Email Handling & Customer Support</li>
+      <li>Transcription & Documentation</li>
+      <li>Calendar Management</li>
+      <li>Microsoft Office & Google Suite</li>
+      <li>Project Management Tools</li>
+    </ul>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="transcription-sample.png" alt="Transcription Sample">
+        <p>Transcription Work Sample</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="data-entry-sample.png" alt="Data Entry Sample">
+        <p>Data Entry Sample</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="email-management.png" alt="Email Management">
+        <p>Email Management Example</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="calendar-management.png" alt="Calendar Management">
+        <p>Calendar Management Example</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form action="mailto:johnlordvegafria733@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    
+    <div class="social-links">
+      <p>Connect with me:</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/johnlord-vegafria-8667a73a4/" target="_blank">LinkedIn</a></li>
+        <li><a href="resume.pdf" target="_blank">Resume</a></li>
+        <li><a href="https://www.facebook.com/johnlord.vegafria.9" target="_blank">Facebook</a></li>
+      </ul>
+    </div>
+
+    <p>Email: <strong>johnlordvegafria733@gmail.com</strong> | Phone: <strong>09455449036</strong></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Johnlord Vegafria. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Canvas for techy live background
+    const canvas = document.getElementById('bgCanvas');
+    const ctx = canvas.getContext('2d');
+    let w = canvas.width = window.innerWidth;
+    let h = canvas.height = window.innerHeight;
+
+    const nodes = [];
+    const nodeCount = 100;
+
+    for (let i = 0; i < nodeCount; i++) {
+      nodes.push({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.5,
+        vy: (Math.random() - 0.5) * 0.5
+      });
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = 'rgba(0,255,153,0.7)';
+      ctx.strokeStyle = 'rgba(0,255,153,0.2)';
+      ctx.lineWidth = 1;
+
+      for (let i = 0; i < nodeCount; i++) {
+        let n = nodes[i];
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, 2, 0, Math.PI*2);
+        ctx.fill();
+
+        for (let j = i+1; j < nodeCount; j++) {
+          let n2 = nodes[j];
+          let dx = n.x - n2.x;
+          let dy = n.y - n2.y;
+          let dist = Math.sqrt(dx*dx + dy*dy);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(n2.x, n2.y);
+            ctx.stroke();
+          }
+        }
+
+        n.x += n.vx;
+        n.y += n.vy;
+        if (n.x < 0 || n.x > w) n.vx *= -1;
+        if (n.y < 0 || n.y > h) n.vy *= -1;
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+
+    window.addEventListener('resize', () => {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+    });
+  </script>
+
+</body>
+</html>
